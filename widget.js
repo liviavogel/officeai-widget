@@ -9,7 +9,7 @@
   if (!configId || configId === 'DEINE_CONFIG_ID') return;
 
   // Supabase Edge Function URL — deine URL einsetzen
-  const API_URL = 'https://DEIN-PROJEKT.supabase.co/functions/v1/chat';
+  const API_URL = 'https://zccpcatyyxmpagqjkfrz.supabase.co/rest/v1/';
 
   let history = [];
   let open = false;
